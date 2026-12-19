@@ -58,3 +58,4 @@ buck-out/
 .cache
 docs/
 .mysql
+config.bat
